@@ -1,0 +1,15 @@
+{
+  "name": "second-app-electron",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "Eu-memo",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^41.5.1"
+  }
+}
