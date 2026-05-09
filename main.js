@@ -1,5 +1,5 @@
 // Importar as dependências necessárias do Electron e do Node.js
-const {app, BrowserWindow} = require('electron')
+const {app, BrowserWindow} = require("electron")
 
 // Função para criar a janela principal da aplicação
 function criarJanela() {
@@ -8,7 +8,7 @@ function criarJanela() {
         height: 600,
         movable: false, // Impede que a janela seja movida
         frame: true, // Remove a barra de título e bordas da janela
-        localtion: 'center', // Centraliza a janela na tela
+        localtion: "center", // Centraliza a janela na tela
         closable: false, // Impede que a janela seja fechada
         resizable: false, // Impede que a janela seja redimensionada
         minimizable: false, // Impede que a janela seja minimizada
@@ -16,7 +16,7 @@ function criarJanela() {
     })
 
     // Carregar o arquivo HTML na janela
-    janela.loadFile('index.html')
+    janela.loadFile("index.html")
 }
 
 app.whenReady().then(criarJanela)
